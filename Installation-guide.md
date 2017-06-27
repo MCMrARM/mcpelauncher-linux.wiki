@@ -170,6 +170,39 @@ game_haschosennottosignintoxbl:1
 ```
 (find the similar lines and alter the numbers)
 
+## Updating to a new version of minecraft
+
+There is little reason to first delete the old files, but if you feel you must, this will do that;
+
+```
+rm -fr assets
+rm libs/libminecraftpe.so
+```
+
+Now simply put the new apk in the launcher dir and once again run `./extract.sh _filename.apk_`
+
+be sure to use the correct apk version.
+
+This can also be used to go back to an older version of minecraft - as always back up your world first!
+
+## Backing up worlds
+
+Your worlds lives in `data/current/games/com.mojang/minecraftWorlds`
+
+Each world has it's own folder the folder names are random you see the world name in the file named 'levelname.txt' inside each folder.
+
+either zip or copy them else were to create a backup, later you can restore you backup by replacing the folder.
+
+## Export world ( .mcworld )
+Zip the contents of a world folder ( not the folder it self ) and rename the resulting file as 'yourworldname.mcworld'
+
+Now you can share your world with other devices.
+
+## Import a .mcworld
+Surprisingly the import world file browser works perfectly;
+![Import button](http://i.imgur.com/sV8TgpQ.png)
+
+
 ## Known bugs
 
 - you can't log into xbox live
