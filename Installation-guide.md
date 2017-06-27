@@ -106,7 +106,7 @@ The files and dirs that you need to copy to a new directory are;
 
 You don't need the LICENSE to run but the GPL requires that it be included if you distribute the files.
 
-now copy the APK you aquired earlier to this dir and run the extract.sh script ( `./extract.sh` ) if all goes well you should be able to launch minecraft next.
+now copy the APK you aquired earlier to this dir and run the extract.sh script ( `./extract.sh _filename.apk_` ) if all goes well you should be able to launch minecraft next.
 I recommend you do this from a terminal window the first few times incase you run into errors and need to provide the debug output.
 
 
