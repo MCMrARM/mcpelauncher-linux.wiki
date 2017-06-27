@@ -14,8 +14,9 @@ sudo apt upgrade
 ```
 sudo dpkg --add-architecture i386
 
-sudo apt install git cmake  zlib1g-dev:i386 libncurses5-dev:i386 libgles2-mesa-dev gcc-multilib g++-multilib zlib1g-dev:i386 libx11-dev:i386 linux-libc-dev:i386 uuid-dev:i386 libpng-dev:i386 libx11-dev:i386 libxext6:i386 
+sudo apt install git cmake  zlib1g-dev:i386 libncurses5-dev:i386 libgles2-mesa-dev gcc-multilib g++-multilib zlib1g-dev:i386 libx11-dev linux-libc-dev:i386 uuid-dev:i386 libpng-dev:i386 libx11-dev:i386 libxext6:i386 
 ```
+( README.md has a bug where libx11-dev:i386 is mentioned twice instead of libx11-dev )
 
 The mcpelauncher-linux [README](https://github.com/MCMrARM/mcpelauncher-linux/blob/master/README.md) states
 > You'll also need to install 32-bit version of the graphic drivers (nvidia drivers ask you about that at installation, so you may need to reinstall/reconfigure them; if you use mesa you'll need to install the libgles2-mesa-dev:i386 and libegl1-mesa-dev:i386 packages)
@@ -29,7 +30,7 @@ sudo apt install libgles2-mesa-dev:i386 libegl1-mesa-dev:i386
 If this complains about unmet dependencies try this instead ( source : 
 [#62 - comment](https://github.com/MCMrARM/mcpelauncher-linux/issues/62#issuecomment-242860044) )
 ```
-sudo apt install libmirclient-dev:i386 libmircommon-dev:i386 libxkbcommon-dev:i386 libmirclient-dev:i386 libwayland-dev:i386 libwayland-egl1-mesa:i386 libegl1-mesa-drivers libegl1-mesa-dev:i386 libegl1-mesa:i386
+sudo apt install libmirclient-dev:i386 libmircommon-dev:i386 libxkbcommon-dev:i386 libmirclient-dev:i386 libwayland-dev:i386 libwayland-egl1-mesa:i386 libegl1-mesa-drivers libegl1-mesa-dev:i386 libegl1-mesa:i386 libgles2-mesa-dev:i386 
 ```
 
 ## Google-Play-API dependencies
@@ -82,19 +83,43 @@ make
 and that compiles & links
 
 
-- [ ] TODO: tidy up the above
-- [ ] TODO: add commandline with parameteres to skip tos and download mincecraft directly
-
 # Getting the Launcher source
 
-`git clone https://github.com/MCMrARM/mcpelauncher-linux.git -b 1.1`
+```
+git clone https://github.com/MCMrARM/mcpelauncher-linux.git -b 1.1
+cd mcpelauncher-linux
+cmake .
+make
+```
+
+_NOTE: on my vagrant test box using mesa cmake complained about missing EGL, but the compile was successfull_
+
+### Copying the compiled files
+
+If you want you can keep the files where they are now, but chances are you will want to recompile later and still keep a working copy of the launcher.
+
+The files and dirs that you need to copy to a new directory are;
+* libs/
+* extract.sh
+* mcpelauncher
+* LICENSE
+
+You don't need the LICENSE to run but the GPL requires that it be included if you distribute the files.
+
+now copy the APK you aquired earlier to this dir and run the extract.sh script ( `./extract.sh` ) if all goes well you should be able to launch minecraft next.
+I recommend you do this from a terminal window the first few times incase you run into errors and need to provide the debug output.
+
+
 
 _NOTE: the -b 1.1 at the end this is needed to get the 1.1 branch untill it is made the master_
 
 - [ ] TODO: Describe who / when you need the files from issue #94 
 - [ ] TODO: Step by step guide to compile the apk downloader, launcher, creating symlinks ( https://github.com/MCMrARM/mcpelauncher-linux/issues/76#issuecomment-295476059 ) and other hoops required
 
-# Creating a desktop shortcut
+# Usefull tips and tricks
+
+
+## Creating a desktop shortcut
 
 If you attempt to create a launcher directly to 'mcpelauncher' it will fail to launch
 but you can create a small script like this;
@@ -106,5 +131,43 @@ cd `dirname $0`
 ```
 In the same directory and call it 'minecraft' and link to that.
 
+## Changing skin
+
+Changing skins require manually editing a file.
+Navigate to the subfolder `data/user/minecraftpe` ( this wont exist untill you've run the launcher once )
+and put your skin as custom.png in this folder.
+Now edit the options file ( `options.txt` ) using your favorite editor 
+
+Find the lines;
+
+```
+game_skintypefull:Standard_Alex
+game_lastcustomskinnew:
+```
+
+and change them to 
+
+```
+game_skintypefull:Standard_Custom
+game_lastcustomskinnew:Standard_Custom
+```
+_NOTE:This seems to always use the Steve model - I've no idea how to get it to use the Alex model_
+
+## Bypass xbox signin
+
+There are some reports that people can't close the xbox popup as the game crashes.
+You can have it not be shown by editing the `options.txt` file 
+Like this:
+```
+game_haseverloggedintoxbl:0
+game_haschosennottosignintoxbl:1
+```
+(find the similar lines and alter the numbers)
+
+## Known bugs
+
+- you can't log into xbox live
+- changing skins via the UI will crash the game
+- changing resolution will mess up the UI size. Go to  settings > video  and pull the "gui scale" slide back and forth to fix this ( untill next resolution change )
 
 - [ ] TODO: Describe update procedure
