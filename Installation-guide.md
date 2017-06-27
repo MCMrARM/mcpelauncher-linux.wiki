@@ -85,14 +85,19 @@ and that compiles & links
 
 # Getting the Launcher source
 
+_NOTE: the -b 1.1 at the end this is needed to get the 1.1 branch until it is made the master_
+
 ```
 git clone https://github.com/MCMrARM/mcpelauncher-linux.git -b 1.1
 cd mcpelauncher-linux
 cmake .
 make
 ```
+_NOTE: if you are using nvidia's proprietary drivers you may need to create some symbolic links in order for EGL/GLES to be detected see here [#76 - comment](https://github.com/MCMrARM/mcpelauncher-linux/issues/76#issuecomment-295476059)_
 
 _NOTE: on my vagrant test box using mesa cmake complained about missing EGL, but the compile was successfull_
+
+
 
 ### Copying the compiled files
 
@@ -110,11 +115,12 @@ now copy the APK you aquired earlier to this dir and run the extract.sh script (
 I recommend you do this from a terminal window the first few times incase you run into errors and need to provide the debug output.
 
 
+## Bugs and work arounds
 
-_NOTE: the -b 1.1 at the end this is needed to get the 1.1 branch untill it is made the master_
+### illegal hardware instruction
+Your cpu may be too old, try using the lib from [#94](https://github.com/MCMrARM/mcpelauncher-linux/issues/94)
 
-- [ ] TODO: Describe who / when you need the files from issue #94 
-- [ ] TODO: Step by step guide to compile the apk downloader, launcher, creating symlinks ( https://github.com/MCMrARM/mcpelauncher-linux/issues/76#issuecomment-295476059 ) and other hoops required
+
 
 # Usefull tips and tricks
 
@@ -170,4 +176,24 @@ game_haschosennottosignintoxbl:1
 - changing skins via the UI will crash the game
 - changing resolution will mess up the UI size. Go to  settings > video  and pull the "gui scale" slide back and forth to fix this ( untill next resolution change )
 
+## Submitting a bug
+
+If you think you found a bug then please, first search and if noting comes up be sure to include;
+- Minecraft version & complete APK name 
+- Launcher source branch
+- Cpu make/model
+- Gfx make/model
+- Driver version
+- Linux distribution 
+
+It may not be needed, but it speeds up the debugging process not having to ask for these details.
+
 - [ ] TODO: Describe update procedure
+
+# Testing procedure
+
+The procedure outlined here has been tested using this vagrant box;
+
+`vagrant init boxcutter/ubuntu1604-desktop`
+
+as well as a physical Linux Mint 18 box, with an i5 and a gtx 970
