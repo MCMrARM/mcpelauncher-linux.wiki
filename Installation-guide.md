@@ -202,12 +202,17 @@ Now you can share your world with other devices.
 Surprisingly the import world file browser works perfectly;
 ![Import button](http://i.imgur.com/sV8TgpQ.png)
 
+## Fullscreen
+
+press F11 to switch between fullscreen and windowed mode - the client will remember what state it was in last and launch in the same next time.
 
 ## Known bugs
 
 - you can't log into xbox live
 - changing skins via the UI will crash the game
 - changing resolution will mess up the UI size. Go to  settings > video  and pull the "gui scale" slide back and forth to fix this ( untill next resolution change )
+
+the gui scale can also be specified at launch using the `--scale #` parameter where # is an integer (?), some experimentation may be required to find a number that suits you ( --scale 3 works for 4k fullscreen )
 
 ## Submitting a bug
 
