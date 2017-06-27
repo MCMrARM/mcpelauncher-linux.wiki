@@ -54,3 +54,5 @@ cd `dirname $0`
 ```
 In the same directory and call it 'minecraft' and link to that.
 
+
+- [ ] TODO: Describe update procedure
