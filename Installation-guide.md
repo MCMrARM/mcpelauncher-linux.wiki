@@ -49,7 +49,6 @@ sudo apt install libcurl4-openssl-dev libprotobuf-dev libprotoc-dev protobuf-com
 # Obtaining a valid APK
 you will need a x86 apk - the easiest way is to use the [Google Play downloader tool](https://github.com/MCMrARM/Google-Play-API) 
 
-_please note that at the time of this writing the one linked in the readme of mcpelauncher-linux is the OLD defunct version!_
 
 ```
 git clone https://github.com/MCMrARM/Google-Play-API.git
@@ -85,10 +84,9 @@ and that compiles & links
 
 # Getting the Launcher source
 
-_NOTE: the -b 1.1 at the end this is needed to get the 1.1 branch until it is made the master_
 
 ```
-git clone https://github.com/MCMrARM/mcpelauncher-linux.git -b 1.1
+git clone https://github.com/MCMrARM/mcpelauncher-linux.git 
 cd mcpelauncher-linux
 cmake .
 make
