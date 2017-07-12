@@ -1,3 +1,5 @@
+**This document is entirely too busy and should be split up into smaller pages for easier maintenance**
+
 _**Note**: this is a work in progress, feel free to edit with helpfull tips - but be sure to note if the tip is for everybody of only for a specific cpu/gfx card/distro_
 
 
@@ -118,7 +120,8 @@ I recommend you do this from a terminal window the first few times incase you ru
 ### illegal hardware instruction
 Your cpu may be too old, try using the lib from [#94](https://github.com/MCMrARM/mcpelauncher-linux/issues/94)
 
-
+### No audio
+it has been suggested that installing "pulseaudio:i386" fixes this issue ( source [#132 - comment](https://github.com/MCMrARM/mcpelauncher-linux/issues/132#issuecomment-314865795)
 
 # Usefull tips and tricks
 
