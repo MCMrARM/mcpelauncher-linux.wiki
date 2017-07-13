@@ -3,41 +3,6 @@ _**Note**: This is a work in progress, so feel free to edit with helpful tips - 
 
 ## [Preparation and required packages](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Pre-Requisites-For-Installation)
 
-# Obtaining a valid APK
-you will need a x86 apk - the easiest way is to use the [Google Play API tool](https://github.com/MCMrARM/Google-Play-API) 
-
-
-```
-git clone https://github.com/MCMrARM/Google-Play-API.git
-cd Google-Play-API
-cmake .
-make
-./gplaydl -tos -a com.mojang.minecraftpe
-```
-
-### For Ubuntu 16.04 users;
-
-You can get a recent enough cmake with out breaking your system by doing a local compile of it;
-
-```
-wget "https://cmake.org/files/v3.7/cmake-3.7.1.tar.gz"
-tar xvzf cmake-3.7.1.tar.gz 
-cd cmake-3.7.1/
-./bootstrap 
-make
-
-```
-
-Now go to where ever you cloned Goole-Play-API, and type
-
-```
-(path to where you extracted cmake)/bin/cmake .
-make
-
-```
-
-and that compiles & links.
-
 
 # Getting the Launcher source
 
