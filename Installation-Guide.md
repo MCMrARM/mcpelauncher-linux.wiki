@@ -13,7 +13,7 @@ cd mcpelauncher-linux
 cmake .
 make
 ```
-_NOTE: if you are using nvidia's proprietary drivers you may need to create some symbolic links in order for EGL/GLES to be detected see here [#76 - comment](https://github.com/MCMrARM/mcpelauncher-linux/issues/76#issuecomment-295476059)_
+_NOTE: If you are using nvidia's proprietary drivers you may need to create some symbolic links in order for EGL/GLES to be detected see here [#76 - comment](https://github.com/MCMrARM/mcpelauncher-linux/issues/76#issuecomment-295476059)_
 
 _NOTE: On my vagrant test box using mesa, cmake complained about missing EGL, but the compile was successful_
 
