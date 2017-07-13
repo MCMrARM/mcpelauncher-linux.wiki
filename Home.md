@@ -11,3 +11,31 @@ This launcher requires either a 32-bit installation or a 64-bit installation wit
 Use these pages to aid in the installation of mcpelauncher and it's dependencies:
 - [Requirements](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Pre-Requisites-For-Installation)
 - [Installation Guide](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Installation-Guide)
+
+## Known bugs
+
+- Inability log into xbox live
+- Changing skins via the UI will crash the game
+
+## Submitting a bug
+
+If you think you found a bug then please, first search and if noting comes up be sure to include;
+- Minecraft version & complete APK name 
+- Launcher source branch
+- CPU make/model
+- GFX card make/model
+- Driver version
+- Linux distribution 
+
+It may not be needed, but it speeds up the debugging process not having to ask for these details.
+
+- [ ] TODO: Describe update procedure
+- [ ] TODO: Add requirements for other major distros 
+
+# Testing procedure
+
+The procedure outlined here has been tested using this vagrant box;
+
+`vagrant init boxcutter/ubuntu1604-desktop`
+
+As well as a physical Linux Mint 18 box, with an i5 and a GTX 970.
