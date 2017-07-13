@@ -7,6 +7,7 @@ This launcher requires either a 32-bit installation or a 64-bit installation wit
 
 - Ubuntu 16.04 or greater (16.04 with additional steps to install a recent cmake. Newer versions may not need this additional step.)
 - Linux Mint 18 or greater
+- Debian 9 
 - Arch Linux
 - CentOS/Red Hat
 
