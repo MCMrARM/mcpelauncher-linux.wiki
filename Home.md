@@ -5,7 +5,8 @@ _**Note**: This is a work in progress, so feel free to edit with helpful tips - 
 ## Recommended distros
 This launcher requires either a 32-bit installation or a 64-bit installation with the ability to acquire necessary 32-bit packages.
 
-- Ubuntu 16.04 (with additional steps to install a recent cmake. Newer versions may not need this additional step.)
+- Ubuntu 16.04 or greater (with additional steps to install a recent cmake. Newer versions may not need this additional step.)
+- Linux Mint 18
 - Arch Linux
 - CentOS/Red Hat
 
