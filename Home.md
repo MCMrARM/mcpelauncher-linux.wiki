@@ -14,10 +14,11 @@ Use these pages to aid in the installation of mcpelauncher and it's dependencies
 - [Requirements](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Pre-Requisites-For-Installation)
 - [Installation Guide](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Installation-Guide)
 
-## Known bugs
+## Known issues
 
 - Inability log into xbox live
 - Changing skins via the UI will crash the game
+- MCPE 1.1.3 core dumps upon launch due to an encrypted file interface
 
 ## Submitting a bug
 
