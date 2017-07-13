@@ -5,7 +5,7 @@
 ## [Redhat / CentOS](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-For-Redhat-CentOS)
 
 # Obtaining a valid APK
-you will need a x86 apk - the easiest way is to use the [Google Play API tool](https://github.com/MCMrARM/Google-Play-API) 
+You will need a x86 apk - the easiest way is to use the [Google Play API tool](https://github.com/MCMrARM/Google-Play-API) 
 
 
 ```
