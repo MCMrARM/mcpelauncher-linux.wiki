@@ -9,5 +9,5 @@ This launcher requires either a 32-bit installation or a 64-bit installation wit
 
 ## Installation
 Use these pages to aid in the installation of mcpelauncher and it's dependencies:
-[Requirements](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Pre-Requisites-For-Installation)
-[Installation Guide](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Installation-Guide)
+- [Requirements](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Pre-Requisites-For-Installation)
+- [Installation Guide](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Installation-Guide)
