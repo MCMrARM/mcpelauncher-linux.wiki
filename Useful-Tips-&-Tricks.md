@@ -42,3 +42,24 @@ game_haseverloggedintoxbl:0
 game_haschosennottosignintoxbl:1
 ```
 (Find the similar lines and alter the numbers.)
+
+## Backing up worlds
+
+Your worlds are located in `/data/current/games/com.mojang/minecraftWorlds`.
+
+Each world has it's own folder the folder names are random you see the world name in the file named 'levelname.txt' inside each folder.
+
+Either zip or copy them elsewhere to create a backup, which you can later restore by replacing the folder with the contents of the zip archive.
+
+## Export world ( .mcworld )
+Zip the contents of a world folder ( not the folder it self ) and rename the resulting file as 'yourworldname.mcworld'
+
+Now you can share your world with other devices.
+
+## Import a .mcworld
+Surprisingly the import world file browser works perfectly;
+![Import button](http://i.imgur.com/sV8TgpQ.png)
+
+## Fullscreen
+
+Press F11 to switch between fullscreen and windowed mode - the client will remember what state it was in last and launch in the same next time.
