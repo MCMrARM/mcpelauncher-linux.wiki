@@ -10,6 +10,7 @@ This launcher requires either a 32-bit installation or a 64-bit installation wit
 - Debian 9 
 - Arch Linux
 - CentOS/Red Hat
+- Fedora 25
 
 ## Installation
 Use these pages to aid in the installation of mcpelauncher and it's dependencies:
