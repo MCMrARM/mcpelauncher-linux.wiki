@@ -1,0 +1,2 @@
+Open a terminal and paste the following command to install all required packages.  
+`sudo dnf install cmake gcc gcc-c++ libX11-devel.i686 mesa-libGLES-devel.i686 mesa-libEGL-devel.i686 glibc-devel.i686 libpng-devel.i686 uuid-devel.i686 libuuid-devel.i686`
