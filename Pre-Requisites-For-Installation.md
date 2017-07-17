@@ -2,7 +2,7 @@
 
 ## [Arch Linux](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-For-Arch-Linux) 
 
-## [Redhat / CentOS](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-For-Redhat-CentOS)
+## [Redhat / CentOS](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-For-Redhat-&-CentOS)
 
 ## [Fedora](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-For-Fedora)
 
