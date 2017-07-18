@@ -21,7 +21,6 @@ Use these pages to aid in the installation of mcpelauncher and it's dependencies
 
 - Inability log into xbox live
 - Changing skins via the UI will crash the game
-- MCPE 1.1.3 core dumps upon launch due to an encrypted file interface
 
 ## Submitting a bug
 
@@ -37,7 +36,6 @@ It may not be needed, but it speeds up the debugging process not having to ask f
 
 - [ ] TODO: Describe update procedure
 - [ ] TODO: Add requirements for other major distros 
-- [ ] TODO: Implement encrypted file interface (MCPE 1.1.3)
 
 # Testing procedure
 
