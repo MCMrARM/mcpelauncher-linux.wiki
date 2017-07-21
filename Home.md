@@ -9,6 +9,8 @@ This launcher requires either a 32-bit installation or a 64-bit installation wit
 - Linux Mint 18 or greater
 - Debian 9 
 - Arch Linux
+- Manjaro Linux
+- Antergos
 - CentOS/Red Hat
 - Fedora 25
 
@@ -34,7 +36,7 @@ If you think you found a bug then please, first search and if noting comes up be
 
 It may not be needed, but it speeds up the debugging process not having to ask for these details.
 
-- [ ] TODO: Describe update procedure
+- [X] TODO: Describe update procedure
 - [ ] TODO: Add requirements for other major distros 
 
 # Testing procedure
