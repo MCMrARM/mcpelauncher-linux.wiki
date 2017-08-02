@@ -24,13 +24,19 @@ game_skintypefull:Standard_Alex
 game_lastcustomskinnew:
 ```
 
-and change them to 
+and change them to these for the Steve model
 
 ```
 game_skintypefull:Standard_Custom
 game_lastcustomskinnew:Standard_Custom
 ```
-_NOTE: This seems to always use the Steve model - It's currently unknown how to use the Alex model_
+
+or these for the Alex model
+
+```
+game_skintypefull:Standard_CustomSlim
+game_lastcustomskinnew:Standard_CustomSlim
+```
 
 ## Bypass Xbox Live sign-in
 
