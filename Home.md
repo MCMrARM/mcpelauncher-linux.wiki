@@ -9,24 +9,17 @@ This launcher requires either a 32-bit installation or a 64-bit installation wit
 
 - Ubuntu 16.04 or greater (16.04 with additional steps to install a recent cmake. Newer versions may not need this additional step.)
 - Linux Mint 18 or greater
-- Debian 9 
+- Debian Stretch (9) 
 - Arch Linux
 - Manjaro Linux
 - Antergos
 - CentOS/Red Hat
-- Fedora 25
-
-![Gameplay demo GIF](https://kris27mc.github.io/files/demo.gif "Gameplay demo")
+- Fedora 25 or greater
 
 ## Installation
 Use these pages to aid in the installation of mcpelauncher and it's dependencies:
 - [Requirements](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Pre-Requisites-For-Installation)
 - [Installation Guide](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Installation-Guide)
-
-## Known issues
-
-- Inability log into xbox live
-- Changing skins via the UI will crash the game
 
 ## Submitting a bug
 
