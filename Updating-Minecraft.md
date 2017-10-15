@@ -10,3 +10,9 @@ Now simply put the new apk in the launcher directory and once again run `./extra
 Be sure to use the correct apk version.
 
 This can also be used to go back to an older version of minecraft - as always back up your world first!
+
+
+## For the APK-download branch
+```
+mcpelauncher setup
+```
