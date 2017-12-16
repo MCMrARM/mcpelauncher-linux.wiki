@@ -1,7 +1,5 @@
 Welcome to the mcpelauncher-linux wiki!
 
-![MCPE logo](https://raw.githubusercontent.com/wiki/kris27mc/minecraft-linux/title.png "MCPE logo")
-
 _**Note**: This is a work in progress, so feel free to edit with helpful tips - but be sure to note if the tip is for everybody or only for a specific piece of hardware or distro_
 
 ## Recommended distros
@@ -9,7 +7,7 @@ This launcher requires either a 32-bit installation or a 64-bit installation wit
 
 - Ubuntu 16.04 or greater (16.04 with additional steps to install a recent cmake. Newer versions may not need this additional step.)
 - Linux Mint 18 or greater
-- Debian Stretch (9) 
+- Debian Stretch 9 
 - Arch Linux
 - Manjaro Linux
 - Antergos
