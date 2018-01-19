@@ -14,3 +14,13 @@ The dedicated server is configurable using a server.properties file with a synta
 - `online-mode` - specifies whether Xbox Live login is required to join the server (default: true)
 - `view-distance` - maximal supported view distance (default: 22)
 - `player-idle-timeout` - timeout in minutes after which players will be disconnected. Unlike the desktop edition, this value supports real numbers; (default: 0 - no timeout)
+
+## Example
+```
+level-dir=world
+level-name=My World
+motd=§eMy Minecraft server
+max-players=100
+gamemode=1
+online-mode=false
+```
