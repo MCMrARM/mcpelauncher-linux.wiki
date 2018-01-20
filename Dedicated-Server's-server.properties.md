@@ -8,7 +8,7 @@ The dedicated server is configurable using a server.properties file with a synta
 - `difficulty` - difficulty level (default: 0 - peaceful)
 - `gamemode` - default gamemode (default 0 - survial)
 - `force-gamemode` - whether the gamemode should be enforced for existing players on join (default: false)
-- `motd` - Message of the Day, displayed on the server list
+- `motd` - Message of the Day, displayed on the server list (has to be set for the server to be shown on the LAN world list, default: empty)
 - `server-port` - port (default: 19132)
 - `max-players` - maximal player count on the server (default: 20)
 - `online-mode` - specifies whether Xbox Live login is required to join the server (default: true)
