@@ -17,7 +17,7 @@ export LD_LIBRARY_PATH="${DIR}:${LD_LIBRARY_PATH}"
 
 Replace it with this:
 ```
-export LD_LIBRARY_PATH="${DIR}:/usr/lib32/nvidia-340:${LD_LIBRARY_PATH}"
+export LD_LIBRARY_PATH="${DIR}:/usr/lib32/nvidia-340:${LD_LIBRARY_PATH}" # replace 340 with your driver version if you have to
 ```
 
 This tells LD to load your nVidia 32 bit libs instead of the MESA ones.
