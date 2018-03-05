@@ -7,3 +7,5 @@ Choose your type of Linux distribution
 [Redhat / CentOS](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-For-Redhat-&-CentOS)
 
 [Fedora](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-For-Fedora)
+
+[Or if you have macOS click here!](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-macOS)
