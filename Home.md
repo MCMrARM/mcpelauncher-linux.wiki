@@ -33,12 +33,12 @@ It may not be needed, but it speeds up the debugging process not having to ask f
 
 # TODOs for this wiki:
 
-- [ ] Describe update procedure (must be updated and must use `sudo make install`)
+- [x] Describe update procedure (must be updated and must use `sudo make install`)
 - [ ] Update requirements for Arch, RedHat/CentOS and Fedora
 - [ ] Add requirements for other major distros (if any)
 - [ ] Update and restyle the wiki, to make it user friendly
 - [ ] Address all the new common bugs in _Bugs and Workarounds_
-- [ ] Separate macOS compiling and running procedures from requirements
+- [x] Separate macOS compiling and running procedures from requirements
 
 # Testing procedure
 
