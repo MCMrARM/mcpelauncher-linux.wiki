@@ -1,23 +1,42 @@
-## Creating a desktop shortcut
+## Creating a desktop shortcut for non installed builds
+
+This can be useful when you don't want to install mcpelauncher-linux in your system.
 
 If you attempt to create a launcher directly to 'mcpelauncher', it will fail to launch
-but you can create a small script like this;
+but you can create a small script like this:
 
 ```
 #!/bin/bash
 cd `dirname $0`
 ./mcpelauncher
 ```
-In the same directory and call it 'Minecraft' and link to that.
+in the same directory and call it 'Minecraft' and link to that.
 
-## Changing your skin
+## Running mcpelauncher in current working directory (useful for beta builds)
 
-Changing skins requires manually editing a file.
-Navigate to the sub-folder `/data/user/minecraftpe` (This wont exist until you've run the launcher at least once.)
-and put your skin as custom.png in this folder.
-Now edit the options file (`options.txt`) using your favorite editor 
+Make a new folder and copy these files and folders there:
+- `mcpelauncher` executable
+- `libs/` folder from source dir
+- `assets/` folder that's inside the Minecraft APK
+- `libminecraftpe.so` library; it is under `lib/x86/` in the Minecraft APK. Copy this file to the `libs/` folder that you copied earlier
+- `mcpelauncher-icon.png` from source dir
 
-Find the lines;
+Start mcpelauncher by opening a terminal in the current folder and type this: `./mcpelauncher`
+
+__NOTE: This method also works with `server` executable; so you can have multiple native servers at once!__
+
+## User data folder
+
+The user data folder is `~/.local/share/mcpelauncher/`
+
+## Changing your skin (if you encounter issues when changing it normally)
+
+Changing skins manually requires editing a file.
+Navigate to the sub-folder `~/.local/share/mcpelauncher/minecraftpe` (This won't exist until you've run the launcher at least once.)
+and put your skin as `custom.png` in this folder.
+Now edit `options.txt` using your favorite editor 
+
+Find the lines:
 
 ```
 game_skintypefull:Standard_Alex
@@ -49,23 +68,33 @@ game_haschosennottosignintoxbl:1
 ```
 (Find the similar lines and alter the numbers.)
 
-## Backing up worlds
+## Backup your worlds manually
 
-Your worlds are located in `/data/current/games/com.mojang/minecraftWorlds`.
+Your worlds are located in `~/.local/share/mcpelauncher/games/com.mojang/minecraftWorlds`.
 
-Each world has it's own folder the folder names are random you see the world name in the file named 'levelname.txt' inside each folder.
+Each world has its own folder but the folder names are random.
+
+However, you can see the world name in the file named `levelname.txt` inside each folder.
 
 Either zip or copy them elsewhere to create a backup, which you can later restore by replacing the folder with the contents of the zip archive.
 
-## Export world ( .mcworld )
-Zip the contents of a world folder ( not the folder it self ) and rename the resulting file as 'yourworldname.mcworld'
+## Manually create a .mcworld file
 
+Zip the contents of a world folder (not the folder itself) and rename the resulting file as 'yourworldname.mcworld'
 Now you can share your world with other devices.
 
-## Import a .mcworld
-Surprisingly the import world file browser works perfectly;
-![Import button](http://i.imgur.com/sV8TgpQ.png)
+## Import a .mcworld manually
 
-## Fullscreen
+Rename the extension of the file from `.mcworld` to `.zip`, then extract all the files inside the zip to a folder. Move that folder to `~/.local/share/mcpelauncher/games/com.mojang/minecraftWorlds`.
 
-Press F11 to switch between fullscreen and windowed mode - the client will remember what state it was in last and launch in the same next time.
+## Import a resource pack manually
+
+Since it seems that you can't (yet) open mcpacks or zips directly into mcpelauncher, there's a quick workaround for that.
+
+If you have a mcpack, then rename the `.mcpack` extension to `.zip`; extract the zip content to a folder; move that folder to `~/.local/share/mcpelauncher/games/com.mojang/resource_packs`.
+
+That's all!
+
+## Switch between fullscreen and windowed
+
+Press F11 to switch fullscreen-windowed mode; you can also use video settings in-game to switch between them.
