@@ -31,6 +31,8 @@ If you think you found a bug then please, first search and if noting comes up be
 
 It may not be needed, but it speeds up the debugging process not having to ask for these details.
 
+# TODOs for this wiki:
+
 - [ ] Describe update procedure (must be updated and must use `sudo make install`)
 - [ ] Update requirements for Arch, RedHat/CentOS and Fedora
 - [ ] Add requirements for other major distros (if any)
