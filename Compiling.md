@@ -1,10 +1,10 @@
 ## [Don't skip the requirements section! Click here if you accidentally did it](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Pre-Requisites-For-Installation)
 
-## Compiling
+## Compiling on Linux
 
 Simply run these commands and you are good to go.
 
-```
+```console
 $ git clone https://github.com/MCMrARM/mcpelauncher-linux # Get the source
 $ cd mcpelauncher-linux
 $ git submodule init && git submodule update # Get the gplaydl submodule
@@ -17,7 +17,7 @@ $ make -j$(nproc) # This will use all cores on your system
 $ sudo make install # This will install mcpelauncher in your system
 ```
 
-## Starting mcpelauncher-linux
+### Starting mcpelauncher-linux on Linux
 
 If you installed mcpelauncher-linux in your system you can find it in your applications menu, under the Games section.
 
@@ -26,6 +26,20 @@ You can also start it by typing `mcpelauncher` in a terminal.
 
 If you didn't install it in your system, change directory to your build directory, then run `./mcpelauncher` in a terminal.
 
+## Compiling on macOS
+
+Run the provided scripts `./setup_bin_libs.sh` (to grab FMOD) and `download_icon.sh` (to grab the icon, which is currently not used)
+
+The commands to build using CMake are as follows:
+
+```console
+$ mkdir build/ && cd build/
+$ cmake ..
+$ make -j$(sysctl -n hw.ncpu) # This will use all the cores on your system
+```
+
+Next, move back into the root directory and start the game with `./start_mcpelauncher.sh`
+
 
 That should do the job. If you have any issues, open an issue ticket and we'll be happy to help you!
 
@@ -33,4 +47,4 @@ That should do the job. If you have any issues, open an issue ticket and we'll b
 
 [Useful tips and tricks](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-&-Tricks)
 
-[Updating Minecraft](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Updating-Minecraft) 
+[Updating Minecraft](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Updating-Minecraft)
