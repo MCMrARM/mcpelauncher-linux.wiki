@@ -1,6 +1,6 @@
 Welcome to the mcpelauncher-linux wiki!
 
-## Recommended distros
+## Recommended OSes
 
 This launcher requires either a 32-bit OS or a 64-bit OS with multiarch support.
 
