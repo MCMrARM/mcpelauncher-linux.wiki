@@ -16,8 +16,8 @@ This launcher requires either a 32-bit installation or a 64-bit installation wit
 
 ## Installation
 Use these pages to aid in the installation of mcpelauncher and it's dependencies:
-- [Requirements](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Pre-Requisites-For-Installation)
-- [Installation Guide](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Installation-Guide)
+- [Requirements](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation)
+- [Installation Guide](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling)
 
 ## Submitting a bug
 
@@ -31,8 +31,12 @@ If you think you found a bug then please, first search and if noting comes up be
 
 It may not be needed, but it speeds up the debugging process not having to ask for these details.
 
-- [X] TODO: Describe update procedure
-- [ ] TODO: Add requirements for other major distros 
+- [ ] Describe update procedure (must be updated and must use `sudo make install`)
+- [ ] Update requirements for Arch, RedHat/CentOS and Fedora
+- [ ] Add requirements for other major distros (if any)
+- [ ] Update and restyle the wiki, to make it user friendly
+- [ ] Address all the new common bugs in _Bugs and Workarounds_
+- [ ] Separate macOS compiling and running procedures from requirements
 
 # Testing procedure
 
