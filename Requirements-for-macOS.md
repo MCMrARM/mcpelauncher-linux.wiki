@@ -10,3 +10,5 @@ Everything else will be built automatically and statically linked against your e
 Next, you'll need to build the project.
 
 __CEF builds on macOS are not (yet) supported!__
+
+[Compiling](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling#compiling-on-macos)
