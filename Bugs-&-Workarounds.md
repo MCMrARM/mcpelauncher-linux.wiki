@@ -1,6 +1,3 @@
-### Illegal hardware instruction
-If receiving this error, your hardware may be too old. Try using these [libraries](http://mrarm.io/download/mcpelauncher_libs_amd.zip). Extract them into the /libs folder of your mcpe-launcher installation. (Taken from [#94](https://github.com/MCMrARM/mcpelauncher-linux/issues/94)).
-
 ### No audio
 It has been suggested that installing `pulseaudio:i386` fixes this issue, as stated in [#132](https://github.com/MCMrARM/mcpelauncher-linux/issues/132#issuecomment-314865795).
 
@@ -9,3 +6,18 @@ Go to  settings > video  and pull the "GUI scale" slider back and forth to fix t
  
 The GUI scale can also be specified at launch using the `--scale #` parameter where # is an integer (?); some experimentation may be required to find a number that suits you (--scale 3 works for 4k fullscreen).
 
+### MCPE doesn't start (or lags, heavy lags) under nvidia-340 drivers or similar ones
+
+The best way to workaround this bug is to install mcpelauncher on your system using the command `sudo make install`, if you didn't do it yet, and then edit `/usr/local/share/mcpelauncher/bin/start_mcpelauncher.sh`
+
+Find this line:
+```
+export LD_LIBRARY_PATH="${DIR}:${LD_LIBRARY_PATH}"
+```
+
+Replace it with this:
+```
+export LD_LIBRARY_PATH="${DIR}:/usr/lib32/nvidia-340:${LD_LIBRARY_PATH}"
+```
+
+This tells LD to load your nVidia 32 bit libs instead of the MESA ones.
