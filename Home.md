@@ -12,15 +12,16 @@ This launcher requires either a 32-bit OS or a 64-bit OS with multiarch support.
 - Arch Linux
 - Manjaro Linux
 - Antergos Linux
-- CentOS/Red Hat
 - Fedora 25 or greater
 - macOS
 
-## Installation
+## Table of Contents
 
-[Requirements](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation)
-
-[Installation Guide](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling)
+- [Requirements](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation)
+- [Compiling](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling)
+- [Updating](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Updating-Minecraft)
+- [Bugs and workarounds](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Bugs-&-Workarounds)
+- [Tips and tricks](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-&-Tricks)
 
 ## Submitting a bug
 
