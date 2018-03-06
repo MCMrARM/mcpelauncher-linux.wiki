@@ -22,7 +22,7 @@ $ make -j$(nproc) # This will use all cores on your system
 $ sudo make install # This will install mcpelauncher in your system
 ```
 
-### Starting mcpelauncher-linux on Linux
+## Starting mcpelauncher-linux
 
 If you installed mcpelauncher-linux in your system you can find it in your applications menu, under the Games section.
 
@@ -43,7 +43,9 @@ $ cmake ..
 $ make -j$(sysctl -n hw.ncpu) # This will use all the cores on your system
 ```
 
-Next, move back into the root directory and start the game with `./start_mcpelauncher.sh`
+## Starting mcpelauncher-linux
+
+Move back into the root directory and start the game with `./start_mcpelauncher.sh`
 
 
 That should do the job. If you have any issues, open an issue ticket and we'll be happy to help you!
