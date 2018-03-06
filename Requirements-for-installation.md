@@ -106,4 +106,4 @@ Next, you'll need to build the project.
 
 __CEF builds on macOS are not (yet) supported!__
 
-[Compiling](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling)
+# [Compiling](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling)
