@@ -1,6 +1,11 @@
-## [Don't skip the requirements section! Click here if you accidentally did it](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Pre-Requisites-For-Installation)
+# [Don't skip the requirements section! Click here if you accidentally did it](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation)
 
-## Compiling on Linux
+# Table of Contents
+
+- [Compiling on Linux](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling#compiling-on-linux)
+- [Compiling on macOS](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling#compiling-on-macos)
+
+# Compiling on Linux
 
 Simply run these commands and you are good to go.
 
@@ -26,7 +31,7 @@ You can also start it by typing `mcpelauncher` in a terminal.
 
 If you didn't install it in your system, change directory to your build directory, then run `./mcpelauncher` in a terminal.
 
-## Compiling on macOS
+# Compiling on macOS
 
 Run the provided scripts `./setup_bin_libs.sh` (to grab FMOD) and `download_icon.sh` (to grab the icon, which is currently not used)
 
@@ -43,8 +48,8 @@ Next, move back into the root directory and start the game with `./start_mcpelau
 
 That should do the job. If you have any issues, open an issue ticket and we'll be happy to help you!
 
-[Bugs & Workarounds](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Bugs-&-Workarounds)
+# [Updating Minecraft](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Updating-Minecraft)
 
-[Useful tips and tricks](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-&-Tricks)
+# [Bugs & Workarounds](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Bugs-&-Workarounds)
 
-[Updating Minecraft](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Updating-Minecraft)
+# [Useful tips and tricks](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-&-Tricks)
