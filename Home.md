@@ -35,10 +35,10 @@ Welcome to the mcpelauncher-linux wiki!
   - [Import a resource pack manually](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-%26-Tricks#import-a-resource-pack-manually)
   - [Switch between fullscreen and windowed mode](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-%26-Tricks#switch-between-fullscreen-and-windowed-mode)
 - [Dedicated Server](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server)
-  - [Server Properties](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server%27s-server.properties#server-properties)
-    - [Default `server.properties`](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server%27s-server.properties#default-serverproperties)
-    - [Supported properties](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server%27s-server.properties#supported-properties)
-    - [Example of a custom `server.properties` file](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server%27s-server.properties#example-of-a-custom-serverproperties-file)
+  - [Server Properties](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server#server-properties)
+    - [Default `server.properties`](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server#default-serverproperties)
+    - [Supported properties](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server#supported-properties)
+    - [Example of a custom `server.properties` file](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server#example-of-a-custom-serverproperties-file)
 
 ## Recommended OSes
 
