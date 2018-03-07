@@ -1,7 +1,11 @@
 # Table of Contents
 
 - [Debian and Debian-based distributions](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#debian-and-debian-based-distributions-such-as-ubuntu-linux-mint-elementary-os-deepin)
+  - [Installing the required dependencies](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#installing-the-required-dependencies)
+  - [Ubuntu 16.04 - Installing CMake 3.7.1](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#ubuntu-1604---installing-cmake-371)
 - [Arch Linux and Arch based distributions](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#arch-linux-and-arch-based-distributions-manjaro-linux-antergos-linux)
+  - [Enabling multilib support](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#enabling-multilib-support)
+  - [Installing the required dependencies](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#installing-the-required-dependencies-1)
 - [Fedora](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#fedora)
 - [macOS](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#macos)
 
@@ -56,7 +60,7 @@ $ rm cmake-3.7.1.tar.gz
 
 # Arch Linux and Arch-based distributions (Manjaro Linux, Antergos Linux)
 
-## Enable multilib & update
+## Enabling multilib support
 First, make sure you have the multilib repository enabled in your `pacman.conf`.
 
 This isn't necessary for Manjaro and Antergos users.
@@ -72,7 +76,7 @@ Next, make sure your system is up-to-date.
 $ sudo pacman -Syu
 ```
 
-## Necessary packages
+## Installing the required dependencies
 __NOTE: This section MUST be updated and no longer applies to mcpelauncher-linux.__
 
 Now use this command to install the required packages
