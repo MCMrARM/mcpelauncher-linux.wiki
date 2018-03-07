@@ -3,7 +3,9 @@
 # Table of Contents
 
 - [Compiling on Linux](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling#compiling-on-linux)
+  - [Starting mcpelauncher-linux](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling#starting-mcpelauncher-linux)
 - [Compiling on macOS](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling#compiling-on-macos)
+  - [Starting mcpelauncher-linux](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling#starting-mcpelauncher-linux-1)
 
 # Compiling on Linux
 
