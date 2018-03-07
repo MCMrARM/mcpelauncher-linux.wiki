@@ -1,8 +1,8 @@
 # Table of Contents
-- [Server Properties](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server%27s-server.properties#server-properties)
-  - [Default `server.properties`](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server%27s-server.properties#default-serverproperties)
-  - [Supported properties](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server%27s-server.properties#supported-properties)
-  - [Example of a custom `server.properties` file](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server%27s-server.properties#example-of-a-custom-serverproperties-file)
+- [Server Properties](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server#server-properties)
+  - [Default `server.properties`](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server#default-serverproperties)
+  - [Supported properties](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server#supported-properties)
+  - [Example of a custom `server.properties` file](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server#example-of-a-custom-serverproperties-file)
 
 # Server Properties
 
