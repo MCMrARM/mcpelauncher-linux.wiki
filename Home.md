@@ -1,5 +1,45 @@
 Welcome to the mcpelauncher-linux wiki!
 
+## In this Wiki
+
+- [Requirements for installation](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation)
+  - [Debian and Debian-based distributions](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#debian-and-debian-based-distributions-such-as-ubuntu-linux-mint-elementary-os-deepin)
+    - [Installing the required dependencies](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#installing-the-required-dependencies)
+    - [Ubuntu 16.04 - Installing CMake 3.7.1](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#ubuntu-1604---installing-cmake-371)
+  - [Arch Linux and Arch based distributions](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#arch-linux-and-arch-based-distributions-manjaro-linux-antergos-linux)
+    - [Enabling multilib support](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#enabling-multilib-support)
+    - [Installing the required dependencies](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#installing-the-required-dependencies-1)
+  - [Fedora](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#fedora)
+  - [macOS](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#macos)
+- [Compiling](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling)
+  - [Compiling on Linux](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling#compiling-on-linux)
+    - [Starting mcpelauncher-linux](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling#starting-mcpelauncher-linux)
+  - [Compiling on macOS](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling#compiling-on-macos)
+    - [Starting mcpelauncher-linux](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling#starting-mcpelauncher-linux-1)
+- [Updating Minecraft](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Updating-Minecraft)
+  - [Updating Minecraft version](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Updating-Minecraft#updating-minecraft-version)
+  - [Updating mcpelauncher-linux](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Updating-Minecraft#updating-mcpelauncher-linux)
+- [Bugs & Workarounds](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Bugs-&-Workarounds)
+  - [No sound](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Bugs-%26-Workarounds#no-sound)
+  - [Changing resolution changes the UI size](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Bugs-%26-Workarounds#changing-resolution-changes-the-ui-size)
+  - [MCPE doesn't start (or lags, heavy lags) under nvidia-340 drivers or similar ones](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Bugs-%26-Workarounds#mcpe-doesnt-start-or-lags-heavy-lags-under-nvidia-340-drivers-or-similar-ones)
+- [Useful Tips & Tricks](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-&-Tricks)
+  - [Creating a desktop shortcut for non installed builds](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-%26-Tricks#creating-a-desktop-shortcut-for-non-installed-builds)
+  - [Running mcpelauncher in current working directory (useful for beta builds)](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-%26-Tricks#running-mcpelauncher-in-current-working-directory-useful-for-beta-builds)
+  - [User data folder](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-%26-Tricks#user-data-folder)
+  - [Changing your skin (if you encounter issues when changing it normally)](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-%26-Tricks#changing-your-skin-if-you-encounter-issues-when-changing-it-normally)
+  - [Bypass Xbox Live sign-in](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-%26-Tricks#bypass-xbox-live-sign-in)
+  - [Backup your worlds manually](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-%26-Tricks#backup-your-worlds-manually)
+  - [Manually create a .mcworld file](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-%26-Tricks#manually-create-a-mcworld-file)
+  - [Import a .mcworld manually](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-%26-Tricks#import-a-mcworld-manually)
+  - [Import a resource pack manually](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-%26-Tricks#import-a-resource-pack-manually)
+  - [Switch between fullscreen and windowed mode](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-%26-Tricks#switch-between-fullscreen-and-windowed-mode)
+- [Dedicated Server](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server)
+  - [Server Properties](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server%27s-server.properties#server-properties)
+    - [Default `server.properties`](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server%27s-server.properties#default-serverproperties)
+    - [Supported properties](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server%27s-server.properties#supported-properties)
+    - [Example of a custom `server.properties` file](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server%27s-server.properties#example-of-a-custom-serverproperties-file)
+
 ## Recommended OSes
 
 This launcher requires either a 32-bit OS or a 64-bit OS with multiarch support.
@@ -14,14 +54,6 @@ This launcher requires either a 32-bit OS or a 64-bit OS with multiarch support.
 - Antergos Linux
 - Fedora 25 or greater
 - macOS
-
-## Table of Contents
-
-- [Requirements](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation)
-- [Compiling](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Compiling)
-- [Updating](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Updating-Minecraft)
-- [Bugs and workarounds](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Bugs-&-Workarounds)
-- [Tips and tricks](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-&-Tricks)
 
 ## Submitting a bug
 
@@ -47,8 +79,8 @@ The procedures described in this wiki have been tested using:
 # TODOs for this wiki:
 
 - [x] Describe update procedure (must be updated and must use `sudo make install`)
-- [ ] Update requirements for Arch, RedHat/CentOS and Fedora
+- [ ] Update requirements for Arch and Fedora
 - [ ] Add requirements for other major distros (if any)
-- [ ] Update and restyle the wiki, to make it user friendly
+- [x] Update and restyle the wiki, to make it user friendly
 - [ ] Address all the new common bugs in _Bugs and Workarounds_
 - [x] Separate macOS compiling and running procedures from requirements
