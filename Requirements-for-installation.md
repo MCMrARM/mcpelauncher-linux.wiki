@@ -77,11 +77,21 @@ $ sudo pacman -Syu
 ```
 
 ## Installing the required dependencies
-__NOTE: This section MUST be updated and no longer applies to mcpelauncher-linux.__
+__NOTE: This section MUST be reviewed. It was updated but further testing is needed__
 
-Now use this command to install the required packages
+Now you can install the necessary packages to build mcpelauncher-linux. If you want a minimal build (No Xbox Live and no first time setup/Google Play APK download) do:
+```console
+$ sudo pacman -S git cmake gcc-multilib lib32-zlib lib32-libx11 lib32-libzip lib32-libpng lib32-curl lib32-openssl lib32-mesa lib32-libudev0 lib32-libevdev lib32-util-linux lib32-libstdc++5 lib32-gcc-libs lib32-glibc
 ```
-sudo pacman -S cmake gcc-multilib lib32-zlib lib32-ncurses gts libglvnd lib32-libglvnd multilib-devel lib32-libxext lib32-libx11 lib32-libpng lib32-util-linux lib32-glibc  
+
+If you also want Xbox Live compatibility, then install those packages as well (CEF build):
+```console
+$ sudo pacman -S lib32-gtk2 lib32-gtkglext lib32-alsa-lib lib32-alsa-plugins lib32-nss lib32-libxss lib32-gconf lib32-libxtst
+```
+
+If you also want the ability to log in to Google Play and download the necessary APK from there at first launch, then install those packages as well (Google Play supported build):
+```console
+$ sudo pacman -S protobuf lib32-libprotobuf
 ```
 
 # Fedora
