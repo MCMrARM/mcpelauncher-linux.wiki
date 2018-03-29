@@ -21,6 +21,7 @@ gamemode=0
 force-gamemode=false
 motd=A Minecraft server
 server-port=19132
+server-port-v6=19133
 max-players=20
 online-mode=true
 view-distance=22
@@ -38,6 +39,7 @@ player-idle-timeout=0
 - `force-gamemode` - whether the gamemode should be enforced for existing players on join (default: false)
 - `motd` - Message of the Day, displayed on the server list (has to be set for the server to be shown on the LAN world list, default: empty)
 - `server-port` - port (default: 19132)
+- `server-port-v6` - port for IPv6 connections (default: 19133)
 - `max-players` - maximal player count on the server (default: 20)
 - `online-mode` - specifies whether Xbox Live login is required to join the server (default: true)
 - `view-distance` - maximal supported view distance (default: 22)
@@ -55,6 +57,7 @@ gamemode=1
 force-gamemode=false
 motd=§eMy Minecraft server
 server-port=19132
+server-port-v6=19133
 max-players=100
 online-mode=false
 view-distance=22
