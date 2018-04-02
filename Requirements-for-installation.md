@@ -77,13 +77,15 @@ $ sudo pacman -Syu
 ```
 
 ## Installing the required dependencies
-__NOTE: This section MUST be reviewed. It was updated but further testing is needed__
 
 Now you can install the necessary packages to build mcpelauncher-linux. If you want a minimal build (No Xbox Live and no first time setup/Google Play APK download) do:
 ```console
 $ sudo pacman -S git cmake gcc-multilib lib32-zlib lib32-libx11 lib32-libpng lib32-curl lib32-openssl lib32-mesa lib32-util-linux lib32-libstdc++5 lib32-gcc-libs lib32-glibc libzip
-$ yaourt -S lib32-libzip lib32-libevdev
+$ yaourt -S lib32-libzip lib32-libevdev lib32-libudev0
 ```
+
+__NOTE: In case `lib32-libzip` fails to install because of PGP signature check you can add `--m-arg --skippgpcheck` in the `yaourt` command arguments.__
+
 
 If you also want Xbox Live compatibility, then install those packages as well (CEF build):
 ```console
