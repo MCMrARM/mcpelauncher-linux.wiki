@@ -46,13 +46,14 @@ This launcher requires either a 32-bit OS or a 64-bit OS with multiarch support.
 
 - Ubuntu 16.04 or greater
 - Linux Mint 18 or greater
-- Debian 9
+- Debian 9 or Unstable
 - elementary OS 0.4 or greater
 - Deepin
 - Arch Linux
 - Manjaro Linux
 - Antergos Linux
 - Fedora 25 or greater
+- OpenSUSE Tumbleweed
 - macOS
 
 ## Submitting a bug
