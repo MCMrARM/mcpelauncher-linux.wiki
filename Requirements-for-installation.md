@@ -61,6 +61,8 @@ $ rm cmake-3.7.1.tar.gz
 # Arch Linux and Arch-based distributions (Manjaro Linux, Antergos Linux)
 
 ## Enabling multilib support
+**NOTE**: It is recommended to use a trustworthy AUR helper. `yaourt` is insecure and vulnerable. Select a helper from [this list](https://wiki.archlinux.org/index.php/AUR_helpers#Active). `trizen` will be used for this tutorial.  
+
 First, make sure you have the multilib repository enabled in your `pacman.conf`.
 
 This isn't necessary for Manjaro and Antergos users.
@@ -80,12 +82,8 @@ $ sudo pacman -Syu
 
 Now you can install the necessary packages to build mcpelauncher-linux. If you want a minimal build (No Xbox Live and no first time setup/Google Play APK download) do:
 ```console
-$ sudo pacman -S git cmake gcc-multilib lib32-zlib lib32-libx11 lib32-libpng lib32-curl lib32-openssl lib32-mesa lib32-util-linux lib32-libstdc++5 lib32-gcc-libs lib32-glibc libzip
-$ yaourt -S lib32-libzip lib32-libevdev lib32-libudev0
+$ trizen -S git cmake gcc-multilib lib32-zlib lib32-libx11 lib32-libpng lib32-curl lib32-openssl lib32-mesa lib32-util-linux lib32-libstdc++5 lib32-gcc-libs lib32-glibc libzip lib32-libzip lib32-libevdev lib32-libudev0
 ```
-
-__NOTE: In case `lib32-libzip` fails to install because of PGP signature check you can add `--m-arg --skippgpcheck` in the `yaourt` command arguments.__
-
 
 If you also want Xbox Live compatibility, then install those packages as well (CEF build):
 ```console
@@ -94,8 +92,7 @@ $ sudo pacman -S lib32-gtk2 lib32-alsa-lib lib32-alsa-plugins lib32-nss lib32-li
 
 If you also want the ability to log in to Google Play and download the necessary APK from there at first launch, then install those packages as well (Google Play supported build):
 ```console
-$ sudo pacman -S protobuf
-$ yaourt -S lib32-libprotobuf
+$ trizen -S protobuf lib32-libprotobuf
 ```
 
 # Fedora
