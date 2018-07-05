@@ -12,7 +12,7 @@
 Simply run these commands and you are good to go.
 
 ```console
-$ git clone https://github.com/MCMrARM/mcpelauncher-linux # Get the source
+$ git clone https://github.com/MCMrARM/mcpelauncher-linux --recursive # Get the source (recursive is required)
 $ cd mcpelauncher-linux
 $ git submodule init && git submodule update # Get the gplaydl submodule
 $ ./download_icon.sh
