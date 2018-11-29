@@ -1,3 +1,5 @@
+# This is a legacy repository, go to [https://github.com/minecraft-linux/mcpelauncher-manifest/wiki](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki)
+
 # Table of Contents
 - [Server Properties](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server#server-properties)
   - [Default `server.properties`](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Dedicated-Server#default-serverproperties)
