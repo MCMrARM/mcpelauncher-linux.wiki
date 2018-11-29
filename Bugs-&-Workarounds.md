@@ -1,3 +1,5 @@
+# This is a legacy repository, go to [https://github.com/minecraft-linux/mcpelauncher-manifest/wiki](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki)
+
 # Table of Contents
 - [No sound](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Bugs-%26-Workarounds#no-sound)
 - [Changing resolution changes the UI size](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Bugs-%26-Workarounds#changing-resolution-changes-the-ui-size)
