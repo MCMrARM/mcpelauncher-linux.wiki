@@ -1,3 +1,5 @@
+# This is a legacy repository, go to [https://github.com/minecraft-linux/mcpelauncher-manifest/wiki](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki)
+
 # Table of Contents
 - [Updating Minecraft version](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Updating-Minecraft#updating-minecraft-version)
 - [Updating mcpelauncher-linux](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Updating-Minecraft#updating-mcpelauncher-linux)
