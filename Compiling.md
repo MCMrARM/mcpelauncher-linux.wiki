@@ -1,3 +1,5 @@
+# This is a legacy repository, go to [https://github.com/minecraft-linux/mcpelauncher-manifest/wiki](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki)
+
 # [Don't skip the requirements section! Click here if you accidentally did it](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation)
 
 # Table of Contents
