@@ -1,3 +1,5 @@
+# This is a legacy repository, go to [https://github.com/minecraft-linux/mcpelauncher-manifest/wiki](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki)
+
 # Table of Contents
 - [Creating a desktop shortcut for non installed builds](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-%26-Tricks#creating-a-desktop-shortcut-for-non-installed-builds)
 - [Running mcpelauncher in current working directory (useful for beta builds)](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Useful-Tips-%26-Tricks#running-mcpelauncher-in-current-working-directory-useful-for-beta-builds)
