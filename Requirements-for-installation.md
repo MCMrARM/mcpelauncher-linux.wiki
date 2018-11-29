@@ -1,3 +1,5 @@
+# This is a legacy repository, go to [https://github.com/minecraft-linux/mcpelauncher-manifest/wiki](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki)
+
 # Table of Contents
 
 - [Debian and Debian-based distributions](https://github.com/MCMrARM/mcpelauncher-linux/wiki/Requirements-for-installation#debian-and-debian-based-distributions-such-as-ubuntu-linux-mint-elementary-os-deepin)
